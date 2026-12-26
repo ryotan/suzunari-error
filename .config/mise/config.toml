@@ -59,7 +59,7 @@ lockfile_platforms = [
 [tools]
 act = "0.2.99"
 age = "1.4.0"
-bun = "1.4.5"
+bun = "1.5.0"
 "github:taiki-e/cargo-hack" = "v0.6.48"
 cosign = "3.1.7"
 gh = "2.108.0"
